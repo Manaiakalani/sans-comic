@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="favicon.svg" alt="Sans Comic logo" width="96" />
+
 # Sans Comic
 
 <p>
